@@ -102,18 +102,6 @@ testing, CI/CD and interview preparation.
 - Azure DevOps
 - Azure Pipelines
 
-## Accessibility
-
-- WCAG
-- Axe
-- Axe DevTools
-- Keyboard Testing
-- NVDA
-- Headings
-- Tables
-- Forms
-- Images
-- Focus
 
 ---
 
